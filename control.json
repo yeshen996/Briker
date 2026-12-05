@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-09-16T09:10:05Z",
+  "updated_at": "2026-12-05T10:13:17Z",
   "version": {
     "latest": "v1.1.0",
-    "minimum_supported": "v1.1.0",
-    "download_url": "https://github.com/yeshen996/Briker/releases/download/v1.1.0/v1.1.0.exe",
-    "release_notes": "1. 修复切换账号后无法搜索工程的问题\n2. 新增塔图权限限制",
-    "download_url_cn": "https://gitee.com/yeshen996/bricker/releases/download/v1.1.0/%E6%90%AC%E7%A0%96%E4%BE%A0v1.1.0.exe"
+    "minimum_supported": "v1.2.0",
+    "download_url": "https://github.com/yeshen996/Briker/releases/download/v1.1.0/v1.2.0.exe",
+    "release_notes": "1. 整体采用C#重新构建，提升流畅度与下载性能；\n2. 美化UI，增加用户名标识；\n3. 修复已知Bug。",
+    "download_url_cn": "https://gitee.com/yeshen996/bricker/releases/download/v1.1.0/%E6%90%AC%E7%A0%96%E4%BE%A0v1.2.0.exe"
   },
   "kill_switch": {
     "enabled": false,
