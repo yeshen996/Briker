@@ -1,12 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T10:14:59Z",
+  "updated_at": "2026-12-15T11:52:53Z",
   "version": {
-    "latest": "v1.3.2",
-    "minimum_supported": "v1.3.2",
-    "download_url": "https://github.com/yeshen996/Briker/releases/download/v1.3.2/default.exe",
-    "release_notes": "1. 修复更新无法成功的bug",
-    "download_url_cn": "https://gitee.com/yeshen996/bricker/releases/download/v1.3.2/%E6%90%AC%E7%A0%96%E4%BE%A0.exe"
+    "latest": "v1.3.3",
+    "minimum_supported": "v1.3.3",
+    "download_url": "https://github.com/yeshen996/Briker/releases/download/v1.3.3/Bricker_v1.3.3.exe",
+    "release_notes": "1. 修复更新后仍循环提示更新的bug\n2. 优化自动更新与程序加密打包",
+    "download_url_cn": "https://gitee.com/yeshen996/bricker/releases/download/v1.3.3/%E6%90%AC%E7%A0%96%E4%BE%A0.exe",
+    "sha256": "9eb7ccbacf3772b21104e8d6284b2587194621334e87ebc040b81fe2bc94b8d4",
+    "size_bytes": 4402768
   },
   "kill_switch": {
     "enabled": false,
